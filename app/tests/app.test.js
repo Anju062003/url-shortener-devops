@@ -4,7 +4,7 @@ const db = { query: jest.fn().mockResolvedValue({ rows: [{ url: 'https://example
 
 test('health returns ok', async () => {
   const r = await request(createApp(db)).get('/health');
-  expect(r.status).toBe(500);
+  expect(r.status).toBe(200);
 });
 
 test('rejects a bad url', async () => {
